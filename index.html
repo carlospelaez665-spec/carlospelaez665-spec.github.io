@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carlos Peláez, foto, video y diseño en Medellín</title>
+<meta name="description" content="Portafolio de Carlos Peláez, comunicador audiovisual de Medellín: aftermovies, campañas, modelaje, documental y piezas creativas. Fotografía, video, edición, color y diseño.">
+<link rel="canonical" href="https://carlospelaez665-spec.github.io/">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="icon" href="icono-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://carlospelaez665-spec.github.io/">
+<meta property="og:title" content="Carlos Peláez, foto, video y diseño en Medellín">
+<meta property="og:description" content="Portafolio de Carlos Peláez, comunicador audiovisual de Medellín: aftermovies, campañas, modelaje, documental y piezas creativas. Fotografía, video, edición, color y diseño.">
+<meta property="og:image" content="https://carlospelaez665-spec.github.io/vista.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Una cara armada con tiras de retratos distintos y, debajo, el nombre Carlos Peláez">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Carlos Peláez","jobTitle":"Comunicador audiovisual","url":"https://carlospelaez665-spec.github.io/","image":"https://carlospelaez665-spec.github.io/vista.jpg","homeLocation":{"@type":"City","name":"Medellín, Colombia"},"sameAs":["https://www.instagram.com/carlos0510_/"]}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/letra.css">
+<link rel="stylesheet" href="css/sitio.css">
+</head>
+<body>
+<a class="saltar" href="#trabajos" data-t="saltar">Saltar a los trabajos</a>
+
+<header class="barra">
+  <a class="etq casa" href="#inicio">Carlos Peláez</a>
+  <nav>
+    <a class="etq" href="#reel" data-t="reel">Reel</a>
+    <a class="etq" href="#trabajos" data-t="trabajos">Trabajos</a>
+    <a class="etq" href="#sobre-mi" data-t="sobre">Sobre mí</a>
+    <a class="etq" href="#contacto" data-t="contacto">Contacto</a>
+    <button class="etq" id="idioma" type="button" lang="en">English</button>
+  </nav>
+</header>
+
+<main id="portada">
+
+  <section class="cara" id="inicio">
+    <div class="lamina" id="lamina"><canvas aria-hidden="true"></canvas><div class="tiras"></div></div>
+    <div class="nombre">
+      <h1 id="nombre" aria-label="Carlos Peláez"><span class="palabra" aria-hidden="true"><span class="renglon fina">Carlos</span></span><span class="palabra" aria-hidden="true"><span class="renglon">Peláez</span></span></h1>
+      <p data-t="rol">Foto, video y diseño desde Medellín. Cada tira de la cara abre un proyecto.</p>
+      <button class="boton" id="barajar" type="button" data-t="barajar">Barajar la cara</button>
+    </div>
+  </section>
+
+  <section class="reel" id="reel" aria-label="Reel">
+    <button type="button">
+      <img src="media/poster/reel.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+      <video data-vista="media/video/vista-reel.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+      <span class="etq"><span data-t="verReel">Ver el reel con sonido</span></span>
+    </button>
+  </section>
+
+  <section class="trabajos" id="trabajos">
+    <div class="titular">
+      <h2 data-t="trabajos">Trabajos</h2>
+      <div id="filtros" role="group"></div>
+    </div>
+    <div id="lista"></div>
+  </section>
+
+  <section class="revelado" id="revelado">
+    <div class="titular"><h2 data-t="revelado">Antes y después</h2><p data-t="reveladoTexto">Arriba, un concierto grabado en log y su corrección de color. Abajo, una foto de obra y su revelado en duotono. Mueve la línea.</p></div>
+    <div id="comp-color"></div>
+    <p class="nota"><a href="#la-gran-estrofa" data-t="compColor">La Gran Estrofa, corrección de color</a></p>
+    <div id="comp-duo"></div>
+    <p class="nota"><a href="#en-obra" data-t="compDuo">En obra, duotono</a></p>
+  </section>
+
+  <section class="sobre" id="sobre-mi">
+    <div id="cuerpo"></div>
+    <div class="palabras">
+      <h2 data-t="sobre">Sobre mí</h2>
+      <div id="bio"></div>
+      <dl id="datos"></dl>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <img class="boca" src="media/boca.webp" alt="" width="2412" height="482" loading="lazy">
+    <div class="habla">
+      <div id="hablemos"></div>
+      <p class="invita" data-t="invita">Si tienes una marca, un evento, una canción o una idea a medias, cuéntame.</p>
+      <ul>
+        <li><a href="mailto:carlosapelaezg@gmail.com">carlosapelaezg@gmail.com</a></li>
+        <li><a href="https://wa.me/573103695749">WhatsApp, +57 310 369 5749</a></li>
+        <li><a href="https://www.instagram.com/carlos0510_/">Instagram, @carlos0510_</a></li>
+        <li><a href="https://www.instagram.com/juca_producciones/"><span data-t="agencia">Agencia</span>, @juca_producciones</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<main id="proyecto" tabindex="-1" hidden></main>
+
+<div id="telon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<dialog id="visor">
+  <div class="marco"></div>
+  <p class="pie"></p>
+  <div class="mandos">
+    <button class="etq ant" type="button" data-t="anterior">Anterior</button>
+    <button class="etq sig" type="button" data-t="proxima">Siguiente</button>
+    <button class="etq cerrar" type="button" data-t="cerrar">Cerrar</button>
+  </div>
+</dialog>
+
+<script src="js/fotos.js"></script>
+<script src="js/proyectos.js"></script>
+<script src="js/cara.js"></script>
+<script src="js/piezas.js"></script>
+<script src="js/sitio.js"></script>
+</body>
+</html>
