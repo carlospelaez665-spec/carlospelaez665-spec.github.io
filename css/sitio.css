@@ -71,6 +71,8 @@ h2 { font-size: clamp(44px, 8.4vw, 128px); line-height: .9; font-weight: 900; fo
 /* el recorte sale de arriba: abajo va el nombre de cada proyecto */
 .reel button > img, .reel button > video { width: 100%; height: min(56.25vw, 100svh); object-fit: cover; object-position: 50% 100%; }
 .reel button > video { position: absolute; inset: 0; transition: opacity .35s; }
+.reel button:focus-visible { outline: 4px solid #fff; outline-offset: -4px; box-shadow: none; }
+.reel button:focus-visible .etq { background: #000; color: #fff; right: 4px; bottom: 4px; }
 .reel > video { width: 100%; height: min(56.25vw, 100svh); object-fit: contain; background: #000; }
 .reel .etq { position: absolute; right: 0; bottom: 0; min-height: clamp(44px, 4.6vw, 68px); padding: 0 clamp(14px, 1.7vw, 26px); font-size: clamp(16px, 1.55vw, 24px); font-weight: 800; }
 .reel .etq::before { content: ""; margin-right: .6em; border-left: .72em solid currentColor; border-block: .43em solid transparent; }
